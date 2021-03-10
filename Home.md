@@ -1,3 +1,4 @@
+# INFORMACIÓN PRINCIPAL
 ## ENTREGA
 - Límite entrega del proyecto: 7 de junio a las 23:55.
 - Todo el contenido debe estar en el repositorio de GitHub, tanto la planificación como los requisitos, diagramas e implementación.
